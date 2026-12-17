@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//iPROMPT//Symposium 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:iprompt-2027-symposium@iprompt
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270414
+SUMMARY:iPROMPT 2027 · Proteomics in Molecular Pathology & Tumour Boards
+LOCATION:BC Children's Hospital Research Institute\, Chan Auditorium\, 938 
+ 28th Ave W\, Vancouver\, BC V5Z 4H4\, Canada
+DESCRIPTION:1st International Symposium · Proteomics in Molecular Patholog
+ y & Tumour Boards.
+END:VEVENT
+END:VCALENDAR

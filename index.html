@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>iPROMPT 2027 · Proteomics in Molecular Pathology &amp; Tumour Boards</title>
+  <meta name="description" content="1st International Symposium on Proteomics in Molecular Pathology &amp; Tumour Boards. April 12–13, 2027, BC Children's Hospital Research Institute, Vancouver, BC, Canada.">
+  <meta name="theme-color" content="#0F2F46">
+
+  <!-- Draft: keep search engines out until the site runs on the final domain. Remove at launch. -->
+
+  <!-- Link previews (LinkedIn, X, email). Use absolute URLs once the domain exists. -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="iPROMPT 2027 · 1st International Symposium">
+  <meta property="og:description" content="Proteomics in Molecular Pathology &amp; Tumour Boards. April 12–13, 2027 · Vancouver, BC, Canada.">
+  <meta property="og:image" content="https://ipromptsymposium.org/assets/og-image.png">
+  <meta property="og:url" content="https://ipromptsymposium.org/">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="iPROMPT 2027 logo with the symposium dates, April 12–13, 2027, Vancouver">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="assets/logo/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/logo/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="assets/logo/apple-touch-icon.png">
+
+  <link rel="stylesheet" href="css/styles.css">
+  <script>document.documentElement.classList.replace("no-js", "js");</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Shown only while draftMode is true in data/content.js -->
+  <div class="draft-banner" id="draftBanner" hidden>
+    <strong>Draft preview.</strong> Registration and the updates form are not connected yet.
+  </div>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#hero" aria-label="iPROMPT 2027, back to top">
+        <img src="assets/logo/iprompt-logo-full.svg" alt="iPROMPT" width="166" height="50">
+      </a>
+
+      <button type="button" class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+        <span class="visually-hidden">Menu</span>
+      </button>
+
+      <nav class="site-nav" id="siteNav" aria-label="Main">
+        <ul class="nav-list">
+          <li><a href="#about">About</a></li>
+          <li><a href="#dates">Dates</a></li>
+          <li data-section="abstracts"><a href="#abstracts">Abstracts</a></li>
+          <li><a href="#venue">Venue</a></li>
+          <li data-section="comingSoon"><a href="#coming-soon">Program</a></li>
+          <li data-section="speakers" hidden><a href="#speakers">Speakers</a></li>
+          <li data-section="program" hidden><a href="#program">Program</a></li>
+          <li><a href="#sponsorship">Sponsors</a></li>
+          <li><a href="#people">People</a></li>
+        </ul>
+        <a class="btn btn-navy btn-small header-cta" href="abstracts.html">Submit an abstract</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Shown after an abstract is submitted on abstracts.html (index.html?abstract=REFERENCE) -->
+  <div class="submit-toast" id="submitToast" role="status" aria-live="polite" hidden>
+    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg>
+    <p id="submitToastText">Thank you! Your abstract was received.</p>
+    <button type="button" class="submit-toast-close" id="submitToastClose" aria-label="Close">×</button>
+  </div>
+
+  <main id="main">
+    <!-- =================================================================== -->
+    <!-- HERO — key information written directly in the HTML                 -->
+    <!-- =================================================================== -->
+    <section class="hero hero-bg" id="hero" aria-labelledby="heroTitle">
+      <div class="hero-photo-layer" id="heroPhoto" aria-hidden="true"></div>
+      <div class="container hero-content">
+        <img class="hero-logo fade-up" style="--delay: 0s" src="assets/logo/iprompt-logo-full.svg" alt="iPROMPT" width="400" height="120">
+
+        <p class="hero-eyebrow fade-up" style="--delay: .1s">1st International Symposium</p>
+
+        <h1 class="hero-title fade-up" id="heroTitle" style="--delay: .2s">
+          <b class="initial">Pro</b>teomics in <b class="initial">M</b>olecular <b class="initial">P</b>athology &amp; <b class="initial">T</b>umour Boards
+        </h1>
+
+        <div class="hero-facts fade-up" style="--delay: .3s">
+          <p class="hero-date">
+            <time datetime="2027-04-12">April 12</time>–<time datetime="2027-04-13">13, 2027</time>
+          </p>
+          <p class="hero-place">
+            <a class="hero-venue-name" href="https://www.bcchr.ca/" target="_blank" rel="noopener">BC Children's Hospital Research Institute</a><span class="nowrap">, Chan Auditorium</span><br>
+            <a href="#venue">938 28th Ave W, Vancouver, BC V5Z 4H4, Canada</a>
+          </p>
+        </div>
+
+        <div class="hero-actions fade-up" style="--delay: .4s">
+          <a class="btn btn-navy" href="abstracts.html">Submit an abstract</a>
+          <a class="btn btn-outline js-register" href="#notify">Registration opens soon</a>
+          <div class="calendar-menu">
+            <button type="button" class="btn btn-outline" id="calendarToggle" aria-expanded="false" aria-controls="calendarOptions">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2v2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2h-2V2h-2v2H9V2H7zm-2 8h14v10H5V10z"/></svg>
+              Add to calendar
+            </button>
+            <ul class="calendar-options" id="calendarOptions" hidden>
+              <li><a id="googleCalendarLink" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=iPROMPT%202027&amp;dates=20270412%2F20270414&amp;location=BC%20Children%27s%20Hospital%20Research%20Institute%2C%20Chan%20Auditorium%2C%20938%2028th%20Ave%20W%2C%20Vancouver%2C%20BC%20V5Z%204H4%2C%20Canada" target="_blank" rel="noopener">Google Calendar</a></li>
+              <li><a id="icsLink" href="iprompt.ics" download="iprompt-2027.ics">Outlook / Apple (.ics)</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- ABOUT                                                               -->
+    <!-- =================================================================== -->
+    <section class="section" id="about" data-section="about" aria-labelledby="aboutTitle">
+      <div class="container about-grid">
+        <div class="reveal">
+          <p class="eyebrow">About</p>
+          <h2 class="section-title" id="aboutTitle">What is <span class="accent">iPROMPT</span>?</h2>
+          <div id="aboutText"></div>
+        </div>
+
+        <figure class="acronym reveal">
+          <figcaption class="visually-hidden">What iPROMPT stands for</figcaption>
+          <img class="acronym-mark" src="assets/logo/iprompt-logo-icon.svg" alt="" width="125" height="154">
+          <ul class="acronym-list">
+            <li><b>Pro</b>teomics</li>
+            <li>in <b>M</b>olecular</li>
+            <li><b>P</b>athology &amp;</li>
+            <li><b>T</b>umour Boards</li>
+          </ul>
+        </figure>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- KEY DATES                                                           -->
+    <!-- =================================================================== -->
+    <section class="section section-tint" id="dates" data-section="keyDates" aria-labelledby="datesTitle">
+      <div class="container dates-grid">
+        <div class="section-head reveal">
+          <p class="eyebrow">Key dates</p>
+          <h2 class="section-title" id="datesTitle">Mark your <span class="accent">calendar</span></h2>
+          <p class="section-lead">Two days in Vancouver, <strong>April 12–13, 2027</strong>.</p>
+          <a class="btn btn-outline" href="iprompt.ics" download="iprompt-2027.ics" id="datesCalendarLink">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2v2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2h-2V2h-2v2H9V2H7zm-2 8h14v10H5V10z"/></svg>
+            Add to calendar (.ics)
+          </a>
+        </div>
+        <ol class="timeline" id="timeline"></ol>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- CALL FOR ABSTRACTS — the form posts to a Google Sheet (Apps Script)  -->
+    <!-- =================================================================== -->
+    <section class="section" id="abstracts" data-section="abstracts" aria-labelledby="abstractsTitle">
+      <div class="container abstracts-teaser reveal">
+        <div>
+          <p class="eyebrow">Call for abstracts</p>
+          <h2 class="section-title" id="abstractsTitle">Submit an <span class="accent">abstract</span></h2>
+          <p class="section-lead" id="abstractsIntro">Share your work on proteomics in molecular pathology, tumour boards and clinical proteomics.</p>
+        </div>
+        <div class="abstracts-teaser-side">
+          <a class="btn btn-navy" href="abstracts.html">Submit an abstract</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- VENUE                                                               -->
+    <!-- =================================================================== -->
+    <section class="section" id="venue" data-section="venue" aria-labelledby="venueTitle">
+      <div class="container venue-grid">
+        <div class="reveal">
+          <p class="eyebrow">Venue</p>
+          <h2 class="section-title" id="venueTitle">See you in <span class="accent">Vancouver</span></h2>
+          <div class="venue-details" id="venueDetails">
+            <!-- Fallback if JavaScript fails -->
+            <p>BC Children's Hospital Research Institute, Chan Auditorium<br>938 28th Ave W, Vancouver, BC V5Z 4H4, Canada</p>
+          </div>
+        </div>
+        <div class="map-column reveal">
+          <div class="map-frame" id="venueMap"></div>
+          <div class="map-buttons" id="venueMapButtons"></div>
+        </div>
+      </div>
+      <div class="container venue-gallery reveal" id="venueGallery" hidden></div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- PROGRAM AND SPEAKERS: COMING SOON (switch off when Phase 2 starts)  -->
+    <!-- =================================================================== -->
+    <section class="section section-tint" id="coming-soon" data-section="comingSoon" aria-labelledby="comingSoonTitle">
+      <div class="container reveal">
+        <p class="eyebrow">Program</p>
+        <h2 class="section-title" id="comingSoonTitle">Program and <span class="accent">speakers</span></h2>
+        <p class="section-lead">The program and invited speakers will be announced soon.</p>
+        <a class="btn btn-outline" href="#notify">Get updates</a>
+      </div>
+    </section>
+
+    <!-- PHASE 2: Speakers (hidden until sections.speakers = true) -->
+    <section class="section" id="speakers" data-section="speakers" aria-labelledby="speakersTitle" hidden>
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Speakers</p>
+          <h2 class="section-title" id="speakersTitle">Invited <span class="accent">speakers</span></h2>
+        </div>
+        <div class="card-grid" id="speakerGrid"></div>
+      </div>
+    </section>
+
+    <!-- PHASE 2: Program (hidden until sections.program = true) -->
+    <section class="section section-tint" id="program" data-section="program" aria-labelledby="programTitle" hidden>
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Program</p>
+          <h2 class="section-title" id="programTitle">Two days, <span class="accent">one program</span></h2>
+        </div>
+        <div class="tabs reveal" id="programTabs"></div>
+      </div>
+    </section>
+
+
+    <!-- =================================================================== -->
+    <!-- SPONSORSHIP                                                         -->
+    <!-- =================================================================== -->
+    <section class="section" id="sponsorship" data-section="sponsorship" aria-labelledby="sponsorshipTitle">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Sponsorship opportunities</p>
+          <h2 class="section-title" id="sponsorshipTitle">Support <span class="accent">iPROMPT 2027</span></h2>
+          <p class="section-lead">Reach molecular pathologists, oncologists, clinical trialists and clinical proteomics experts. Four packages and several additional options are available.</p>
+        </div>
+        <div class="sponsor-actions reveal">
+          <a class="btn btn-navy" href="sponsorship.html">See packages and benefits</a>
+          <a class="btn btn-outline" id="sponsorMailLink" href="mailto:philipp.lange@ubc.ca,oliver.schilling@mol-med.uni-freiburg.de?subject=iPROMPT%202027%20sponsorship">Contact us about sponsorship</a>
+        </div>
+
+        <!-- PHASE 2: sponsor logos by tier (hidden until sections.sponsorLogos = true) -->
+        <div class="sponsor-logos" id="sponsorLogos" data-section="sponsorLogos" hidden></div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- PEOPLE BEHIND iPROMPT                                               -->
+    <!-- =================================================================== -->
+    <section class="section section-tint" id="people" data-section="committee" aria-labelledby="peopleTitle">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Conference chairs</p>
+          <h2 class="section-title" id="peopleTitle">The <span class="accent">people</span> behind iPROMPT</h2>
+        </div>
+        <div class="people-grid" id="committeeGrid"></div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- STAY UPDATED                                                        -->
+    <!-- =================================================================== -->
+    <section class="section section-navy" id="notify" data-section="notify" aria-labelledby="notifyTitle">
+      <div class="container">
+        <div class="reveal">
+          <p class="eyebrow eyebrow-light">Stay updated</p>
+          <h2 class="section-title" id="notifyTitle">Be the first to know when <span class="accent-coral">registration opens</span></h2>
+          <form class="notify-form" id="notifyForm" novalidate>
+            <label class="visually-hidden" for="notifyEmail">Email address</label>
+            <input type="email" id="notifyEmail" name="email" placeholder="you@institution.org" autocomplete="email" required>
+            <div class="visually-hidden" aria-hidden="true"><label for="notifyWebsite">Leave this field empty</label><input type="text" id="notifyWebsite" name="website" tabindex="-1" autocomplete="off"></div>
+            <button class="btn btn-coral" type="submit">Notify me</button>
+          </form>
+          <p class="form-note">We will only use your email to send updates about iPROMPT 2027.</p>
+          <p class="form-status" id="notifyStatus" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================================================================== -->
+  <!-- FOOTER                                                                -->
+  <!-- ===================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <img class="footer-logo" src="assets/logo/iprompt-logo-full.svg" alt="iPROMPT" width="150" height="45">
+          <p class="footer-event">1st International Symposium · Proteomics in Molecular Pathology &amp; Tumour Boards<br>April 12–13, 2027 · BC Children's Hospital Research Institute, Vancouver, BC, Canada</p>
+        </div>
+        <div class="footer-org">
+          <h2 class="footer-heading">Organized by</h2>
+          <ul class="institution-list" id="institutionList"></ul>
+        </div>
+      </div>
+
+      <div class="footer-land" id="landAcknowledgement"></div>
+
+      <!-- Copyright notice: set copyrightNotice in data/content.js (hidden while empty) -->
+      <p class="footer-copy" id="footerCopy" hidden></p>
+    </div>
+  </footer>
+
+  <script src="data/content.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

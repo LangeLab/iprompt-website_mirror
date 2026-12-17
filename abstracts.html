@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Submit an abstract · iPROMPT 2027</title>
+  <meta name="description" content="Submit an abstract (poster or short talk) to iPROMPT 2027, the 1st International Symposium on Proteomics in Molecular Pathology &amp; Tumour Boards.">
+  <meta name="theme-color" content="#0F2F46">
+
+  <link rel="icon" href="assets/logo/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/logo/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="assets/logo/apple-touch-icon.png">
+
+  <link rel="stylesheet" href="css/styles.css">
+  <script>document.documentElement.classList.replace("no-js", "js");</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Shown only while draftMode is true in data/content.js -->
+  <div class="draft-banner" id="draftBanner" hidden>
+    <strong>Draft preview.</strong> Registration and the updates form are not connected yet.
+  </div>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="iPROMPT 2027 home">
+        <img src="assets/logo/iprompt-logo-full.svg" alt="iPROMPT" width="166" height="50">
+      </a>
+      <a class="btn btn-outline btn-small" href="index.html">Back to the main page</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-head" aria-labelledby="abstractsPageTitle">
+      <div class="container narrow">
+        <p class="eyebrow">Call for abstracts</p>
+        <h1 class="section-title" id="abstractsPageTitle">Submit an <span class="accent">abstract</span></h1>
+        <p class="section-lead" id="abstractsIntro">Share your work on proteomics in molecular pathology, tumour boards and clinical proteomics.</p>
+        <ul class="abstract-facts abstract-facts-row" id="abstractFacts">
+          <li data-fact="deadline" hidden><strong>Deadline:</strong> <span id="abstractDeadline"></span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section-form" aria-label="Abstract submission form">
+      <div class="container narrow">
+        <form class="abstract-form" id="abstractForm" data-return="index.html" novalidate>
+          <fieldset>
+            <legend>Presenting author</legend>
+            <div class="field-row">
+              <div class="field"><label for="absFirstName">First name</label><input id="absFirstName" name="firstName" autocomplete="given-name" maxlength="100" required></div>
+              <div class="field"><label for="absLastName">Last name</label><input id="absLastName" name="lastName" autocomplete="family-name" maxlength="100" required></div>
+            </div>
+            <div class="field-row">
+              <div class="field"><label for="absEmail">Email</label><input id="absEmail" name="email" type="email" autocomplete="email" maxlength="320" required></div>
+              <div class="field">
+                <label for="absPosition">Position</label>
+                <select id="absPosition" name="position" required>
+                  <option value="">Choose one</option>
+                  <option>Graduate student</option>
+                  <option>Postdoctoral fellow</option>
+                  <option>Faculty / Principal investigator</option>
+                  <option>Clinician</option>
+                  <option>Pathologist</option>
+                  <option>Research staff</option>
+                  <option>Industry</option>
+                  <option>Other</option>
+                </select>
+              </div>
+            </div>
+            <div class="field-row">
+              <div class="field"><label for="absInstitution">Institution</label><input id="absInstitution" name="institution" autocomplete="organization" maxlength="200" required></div>
+              <div class="field"><label for="absCountry">Country</label><input id="absCountry" name="country" autocomplete="country-name" maxlength="100" required></div>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Abstract</legend>
+            <div class="field"><label for="absTitle">Title</label><input id="absTitle" name="title" maxlength="250" required></div>
+            <div class="field">
+              <label for="absAuthors">Authors</label>
+              <input id="absAuthors" name="authors" maxlength="1000" required>
+            </div>
+            <div class="field">
+              <label for="absAffiliations">Affiliations</label>
+              <textarea id="absAffiliations" name="affiliations" rows="3" maxlength="2000" required></textarea>
+            </div>
+            <div class="field">
+              <label for="absText">Abstract text</label>
+              <textarea id="absText" name="abstract" rows="12" required aria-describedby="absWordCount"></textarea>
+              <p class="field-hint"><span class="word-count" id="absWordCount" aria-live="polite">0 / <span class="js-word-limit">300</span> words</span></p>
+            </div>
+          </fieldset>
+
+          <fieldset class="choice-group">
+            <legend>Presentation preference</legend>
+            <label class="choice"><input type="radio" name="preference" value="Poster" required> Poster</label>
+            <label class="choice"><input type="radio" name="preference" value="Short talk"> Short talk</label>
+            <label class="choice"><input type="radio" name="preference" value="Either"> Either</label>
+            <p class="field-hint">Final format is decided by the organizing committee.</p>
+          </fieldset>
+
+          <label class="choice choice-consent"><input type="checkbox" name="consent" id="absConsent" value="yes" required> All authors have approved this submission, and I agree that the title, authors and abstract may be published in the symposium program if accepted.</label>
+
+          <div class="visually-hidden" aria-hidden="true"><label for="absWebsite">Leave this field empty</label><input type="text" id="absWebsite" name="website" tabindex="-1" autocomplete="off"></div>
+
+          <div class="form-actions">
+            <button class="btn btn-navy" type="submit">Submit abstract</button>
+            <p class="form-status" id="abstractStatus" role="status" aria-live="polite"></p>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <img class="footer-logo" src="assets/logo/iprompt-logo-full.svg" alt="iPROMPT" width="150" height="45">
+          <p class="footer-event">1st International Symposium · Proteomics in Molecular Pathology &amp; Tumour Boards<br>April 12–13, 2027 · BC Children's Hospital Research Institute, Vancouver, BC, Canada</p>
+        </div>
+        <div class="footer-org">
+          <h2 class="footer-heading">Organized by</h2>
+          <ul class="institution-list" id="institutionList"></ul>
+        </div>
+      </div>
+
+      <div class="footer-land" id="landAcknowledgement"></div>
+
+      <p class="footer-copy" id="footerCopy" hidden></p>
+    </div>
+  </footer>
+
+  <script src="data/content.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
